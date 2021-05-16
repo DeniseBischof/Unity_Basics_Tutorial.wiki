@@ -35,7 +35,7 @@
 
  ![7](https://raw.githubusercontent.com/DeniseBischof/Unity_Introduction/main/Images/Unity%20Download/7.png)
 
-* Wählt die Art von Projekt aus, das ihr erstellen wollt und klickt CREATE (ihr könnt immer 3D auswählen und nachher sehr einfach wechseln)
+* Wählt die Art von Projekt aus, das ihr erstellen wollt und klickt CREATE (ihr könnt immer 3D auswählen und nachher sehr einfach zu 2D wechseln)
 * Unity erstellt nun ein neues Projekt in dem von euch gewähltem Verzeichnis
 
  ![8](https://raw.githubusercontent.com/DeniseBischof/Unity_Introduction/main/Images/Unity%20Download/8.png)
