@@ -9,7 +9,7 @@ Vuforia ist ein Augmented-Reality-Softwareentwicklungskit (SDK) für Mobilgerät
 * downloade das neuste Vuforia Unity Package 
 
 
-`add-vuforia-package-10-12-3.unitypackage (138.88 MB)`
+`add-vuforia-package-10-12-3.unitypackage (138.88 MB)`<br>
 `MD5: db7768081df383deb601a7f603390d89`
 
 
