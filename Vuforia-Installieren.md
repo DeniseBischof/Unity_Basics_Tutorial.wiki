@@ -3,7 +3,7 @@ Vuforia ist ein Augmented-Reality-Softwareentwicklungskit (SDK) für Mobilgerät
 <img src="https://raw.githubusercontent.com/DeniseBischof/TI_AR_Workshop/main/Pictures/Feature_Ex.png" width="400">
 <br>
 
-### 1.
+
 * Gehe zu https://developer.vuforia.com 
 * melde dich an und gehe zu Downloads 
 * downloade das neuste Vuforia Unity Package 
@@ -13,20 +13,21 @@ Vuforia ist ein Augmented-Reality-Softwareentwicklungskit (SDK) für Mobilgerät
 `MD5: db7768081df383deb601a7f603390d89`
 
 
-
-### 2.
 * Klick auf **Develop **und wähl den **License Manager** aus
 * Erstelle einen neuen kostenlosen Entwicklungsschlüssel
 
 <br><img src="https://raw.githubusercontent.com/DeniseBischof/TI_AR_Workshop/main/Pictures/LicenseKey.png" width="400">
 
-### 3.
 * Erstelle im Target Manager eine neue Marker-Datenbank. 
 * Wähle **Device ** als Datenbanktyp
-* Lade ein Bild hoch, was du als Marker verwenden möchtest
-> Am besten ist ein kontrastreiches Bild
 
 <br><img src="https://raw.githubusercontent.com/DeniseBischof/TI_AR_Workshop/main/Pictures/Database.png" width="400">
 
-### 4. 
+* Lade ein Bild hoch, was du als Marker verwenden möchtest
+![image](https://user-images.githubusercontent.com/33006225/207664411-8760213a-5dc9-43d3-ba6a-dccc933e82ab.png)
+
+* Lade anschließend die erstellte Datenbank als Unity Package herunter
+
+> Am besten ist ein kontrastreiches Bild mit viel Struktur
+
 * Klicke 
