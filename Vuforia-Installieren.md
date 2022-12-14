@@ -23,4 +23,10 @@ Vuforia ist ein Augmented-Reality-Softwareentwicklungskit (SDK) für Mobilgerät
 ### 3.
 * Erstelle im Target Manager eine neue Marker-Datenbank. 
 * Wähle **Device ** als Datenbanktyp
+* Lade ein Bild hoch, was du als Marker verwenden möchtest
+> Am besten ist ein kontrastreiches Bild
+
 <br><img src="https://raw.githubusercontent.com/DeniseBischof/TI_AR_Workshop/main/Pictures/Database.png" width="400">
+
+### 4. 
+* Klicke 
