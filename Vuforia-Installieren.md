@@ -37,3 +37,7 @@ Vuforia ist ein Augmented-Reality-Softwareentwicklungskit (SDK) für Mobilgerät
 * Du kannst einfach direkt auf die .pkg Dateien klicken und sie sollten sich automatisch in Unity öffnen oder in Unity über **Assets>Import Package**
 
 <br><img src="https://user-images.githubusercontent.com/33006225/207665370-5165fdf3-2b3c-4dab-804c-bdf89c15035d.png" width="400">
+
+* Anschließend muss der Development Key im Unity Project im neuen Vuforia Fenster (Ctrl+Shif+V) eingefügt werden
+<br><img src="https://user-images.githubusercontent.com/33006225/207665894-25403c66-aea4-4932-b8f2-ea3a70feb06e.png" width="400">
+
