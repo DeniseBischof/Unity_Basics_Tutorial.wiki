@@ -13,13 +13,13 @@ Vuforia ist ein Augmented-Reality-Softwareentwicklungskit (SDK) für Mobilgerät
 `MD5: db7768081df383deb601a7f603390d89`
 
 
-* Klick auf **Develop **und wähl den **License Manager** aus
+* Klick auf **Develop** und wähl den **License Manager** aus
 * Erstelle einen neuen kostenlosen Entwicklungsschlüssel
 
 <br><img src="https://raw.githubusercontent.com/DeniseBischof/TI_AR_Workshop/main/Pictures/LicenseKey.png" width="400">
 
 * Erstelle im Target Manager eine neue Marker-Datenbank. 
-* Wähle **Device ** als Datenbanktyp
+* Wähle **Device** als Datenbanktyp
 
 <br><img src="https://raw.githubusercontent.com/DeniseBischof/TI_AR_Workshop/main/Pictures/Database.png" width="400">
 
@@ -35,7 +35,6 @@ Vuforia ist ein Augmented-Reality-Softwareentwicklungskit (SDK) für Mobilgerät
 
 * Importiere nun die beiden Unitypackages in dein Projekt
 * Du kannst einfach direkt auf die .pkg Dateien klicken und sie sollten sich automatisch in Unity öffnen oder in Unity über **Assets>Import Package**
-
 <br><img src="https://user-images.githubusercontent.com/33006225/207665370-5165fdf3-2b3c-4dab-804c-bdf89c15035d.png" width="400">
 
 * Anschließend muss der Development Key im Unity Project im neuen Vuforia Fenster (Ctrl+Shif+V) eingefügt werden
