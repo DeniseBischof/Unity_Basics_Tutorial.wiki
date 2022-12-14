@@ -24,10 +24,16 @@ Vuforia ist ein Augmented-Reality-Softwareentwicklungskit (SDK) für Mobilgerät
 <br><img src="https://raw.githubusercontent.com/DeniseBischof/TI_AR_Workshop/main/Pictures/Database.png" width="400">
 
 * Lade ein Bild hoch, was du als Marker verwenden möchtest
-![image](https://user-images.githubusercontent.com/33006225/207664411-8760213a-5dc9-43d3-ba6a-dccc933e82ab.png)
+
+<br><img src="https://user-images.githubusercontent.com/33006225/207664411-8760213a-5dc9-43d3-ba6a-dccc933e82ab.png" width="400">
 
 * Lade anschließend die erstellte Datenbank als Unity Package herunter
 
+<br><img src="https://user-images.githubusercontent.com/33006225/207664735-aefd00c6-8151-48b4-b0f6-04c695f1a9f3.png" width="400">
+
 > Am besten ist ein kontrastreiches Bild mit viel Struktur
 
-* Klicke 
+* Importiere nun die beiden Unitypackages in dein Projekt
+* Du kannst einfach direkt auf die .pkg Dateien klicken und sie sollten sich automatisch in Unity öffnen oder in Unity über **Assets>Import Package**
+
+<br><img src="https://user-images.githubusercontent.com/33006225/207665370-5165fdf3-2b3c-4dab-804c-bdf89c15035d.png" width="400">
