@@ -19,3 +19,8 @@ Vuforia ist ein Augmented-Reality-Softwareentwicklungskit (SDK) für Mobilgerät
 * Erstelle einen neuen kostenlosen Entwicklungsschlüssel
 
 <br><img src="https://raw.githubusercontent.com/DeniseBischof/TI_AR_Workshop/main/Pictures/LicenseKey.png" width="400">
+
+### 3.
+* Erstelle im Target Manager eine neue Marker-Datenbank. 
+* Wähle **Device ** als Datenbanktyp
+<br><img src="https://raw.githubusercontent.com/DeniseBischof/TI_AR_Workshop/main/Pictures/Database.png" width="400">
